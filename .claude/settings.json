@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod 600 /Users/rslwong/work/slack_bot/token.dat)",
+      "Bash(./venv/bin/python -c \"import slack_common, send_slack_message, receive_slack_message; print\\('imports OK'\\)\")",
+      "Bash(./venv/bin/python send_slack_message.py --help)"
+    ]
+  }
+}
